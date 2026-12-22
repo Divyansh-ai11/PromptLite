@@ -6,6 +6,10 @@ PromptLite is an AI-powered prompt optimization tool that reduces unnecessary wo
 
 It uses Google's Gemini API to optimize prompts through three modes: Light, Balanced, and Aggressive.
 
+## Demo
+
+![PromptLite Demo](asset/promptlite-demo.png)
+
 ## Features
 
 - **Three optimization modes:** Light, Balanced, and Aggressive.
