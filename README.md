@@ -8,7 +8,7 @@ It uses Google's Gemini API to optimize prompts through three modes: Light, Bala
 
 ## Demo
 
-![PromptLite Demo](asset/promptlite-demo.png)
+![PromptLite Demo](asset/demo.png)
 
 ## Features
 
