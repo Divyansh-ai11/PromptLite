@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PromptLite</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>PromptLite</h1>
+            <p>Less prompt. Same intent. Smarter AI.</p>
+        </header>
+
+        <label for="prompt">Your original prompt</label>
+        <textarea
+            id="prompt"
+            placeholder="Enter your prompt here..."
+        ></textarea>
+
+        <label for="mode">Optimization mode</label>
+        <select id="mode">
+            <option value="light">Light</option>
+            <option value="balanced" selected>Balanced</option>
+            <option value="aggressive">Aggressive</option>
+        </select>
+
+        <button id="optimizeBtn">Optimize Prompt</button>
+
+        <div id="status"></div>
+
+        <div id="resultSection" hidden>
+            <label for="optimizedPrompt">Optimized prompt</label>
+            <textarea id="optimizedPrompt" readonly></textarea>
+
+            <div id="tokenResults"></div>
+
+            <button id="copyBtn">Copy Optimized Prompt</button>
+        </div>
+
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

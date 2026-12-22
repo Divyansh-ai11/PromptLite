@@ -1,0 +1,5 @@
+tiktoken
+python-dotenv
+google-genai
+fastapi
+uvicorn

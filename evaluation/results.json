@@ -1,0 +1,35 @@
+[
+    {
+        "id": 1,
+        "category": "coding",
+        "mode": "light",
+        "original_tokens": 30,
+        "optimized_tokens": 25,
+        "tokens_saved": 5,
+        "reduction_percentage": 16.67,
+        "validation": true,
+        "status": "Accepted"
+    },
+    {
+        "id": 2,
+        "category": "coding",
+        "mode": "light",
+        "original_tokens": 29,
+        "optimized_tokens": 24,
+        "tokens_saved": 5,
+        "reduction_percentage": 17.24,
+        "validation": true,
+        "status": "Accepted"
+    },
+    {
+        "id": 3,
+        "category": "education",
+        "mode": "light",
+        "original_tokens": 24,
+        "optimized_tokens": 22,
+        "tokens_saved": 2,
+        "reduction_percentage": 8.33,
+        "validation": true,
+        "status": "Accepted"
+    }
+]

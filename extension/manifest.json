@@ -1,0 +1,21 @@
+
+
+{
+  "manifest_version": 3,
+  "name": "PromptLite",
+  "version": "1.0.0",
+  "description": "Optimize prompts while preserving their original intent.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8000/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "PromptLite"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

@@ -1,0 +1,102 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 380px;
+    min-height: 450px;
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #1f2937;
+}
+
+.container {
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+header h1 {
+    font-size: 25px;
+    color: #2563eb;
+    margin-bottom: 6px;
+}
+
+header p {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 14px 0 7px;
+}
+
+textarea,
+select {
+    width: 100%;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 13px;
+    background: white;
+}
+
+textarea {
+    height: 110px;
+    resize: vertical;
+    font-family: Arial, sans-serif;
+}
+
+select {
+    height: 38px;
+}
+
+button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 16px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+button:disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+}
+
+#status {
+    margin-top: 12px;
+    font-size: 12px;
+    text-align: center;
+    color: #4b5563;
+}
+
+#optimizedPrompt {
+    height: 120px;
+    background: #f9fafb;
+}
+
+#tokenResults {
+    margin-top: 12px;
+    font-size: 12px;
+    line-height: 1.8;
+    color: #374151;
+}
